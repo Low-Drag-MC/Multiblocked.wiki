@@ -1,8 +1,10 @@
-# Multiblocked
+# Multiblocked (1.16+)
 
 **Multiblocked (MBD) is an extremely flexible yet vanilla-esque multiblock mod, that embraces aspects of MultiblockTweaker and Modular Machinery.**
 
 The goal was to make it as easy as possible for modpack/mod authors to create multiblocks to bring together different concepts from different mods (power, mana, vis etc), and provide extremely detailed manipulation for these concepts. MBD is essentially both a tweaker mod and a library that provides rendering and logic-checking APIs.
+
+### Note: [1.12.2 wiki](https://github.com/CleanroomMC/Multiblocked/wiki)
 
 ## Contents
  1. [Home](https://github.com/CleanroomMC/Multiblocked/wiki)
@@ -16,7 +18,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-RecipeMap)
   - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Pattern)
 
-**CraftTweaker**
+**KubeJS**
 
 **Java Addon**
 
