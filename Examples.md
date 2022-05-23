@@ -1,2 +1,2 @@
-[examples](https://github.com/CleanroomMC/Multiblocked/files/8482415/examples_2.zip)
-unpack in the minecraft folder.
+[examples + scripts](https://github.com/Low-Drag-MC/Multiblocked/files/8754963/examples_scripts.zip)
+unpack in the minecraft root.
