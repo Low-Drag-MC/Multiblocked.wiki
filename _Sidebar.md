@@ -13,7 +13,7 @@
 
 </details>
 <details>
-  <summary>CraftTweaker</summary>
+  <summary>KubeJS</summary>
 
 </details>
 <details>
