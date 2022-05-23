@@ -4,23 +4,23 @@
 
 The goal was to make it as easy as possible for modpack/mod authors to create multiblocks to bring together different concepts from different mods (power, mana, vis etc), and provide extremely detailed manipulation for these concepts. MBD is essentially both a tweaker mod and a library that provides rendering and logic-checking APIs.
 
-### Note: [1.12.2 wiki](https://github.com/CleanroomMC/Multiblocked/wiki)
+### Note: [1.12.2 wiki](https://github.com/Low-Drag-MC/Multiblocked/wiki)
 
 ## Contents
- 1. [Home](https://github.com/CleanroomMC/Multiblocked/wiki)
- 2. [Installation](https://github.com/CleanroomMC/Multiblocked/wiki/Installation)
+ 1. [Home](https://github.com/Low-Drag-MC/Multiblocked/wiki)
+ 2. [Installation](https://github.com/Low-Drag-MC/Multiblocked/wiki/Installation)
 
 **Tutorials**
-  - [Creating a Multiblock](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Creating-a-Multiblock-Structure)
-  - [Renderer](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Renderer)
-    + [Emissive Texture and Custom Layer](https://github.com/CleanroomMC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer)
-    + [Animation Models (Geckolib)](https://github.com/CleanroomMC/Multiblocked/wiki/Animation-Models-(Geckolib))
-  - [RecipeMap](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-RecipeMap)
-  - [Pattern](https://github.com/CleanroomMC/Multiblocked/wiki/Tutorial:-Pattern)
+  - [Creating a Multiblock](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Creating-a-Multiblock-Structure)
+  - [Renderer](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Renderer)
+    + [Emissive Texture and Custom Layer](https://github.com/Low-Drag-MC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer)
+    + [Animation Models (Geckolib)](https://github.com/Low-Drag-MC/Multiblocked/wiki/Animation-Models-(Geckolib))
+  - [RecipeMap](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-RecipeMap)
+  - [Pattern](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Pattern)
 
 **KubeJS**
 
 **Java Addon**
 
 **Demos**
-  - [Examples](https://github.com/CleanroomMC/Multiblocked/wiki/Examples)
+  - [Examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
