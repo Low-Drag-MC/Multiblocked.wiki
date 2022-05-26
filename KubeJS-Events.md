@@ -33,17 +33,24 @@ All events can be found here: [events](https://github.com/Low-Drag-MC/Multiblock
 
 We just a brief description of what the event does. For parameters, see the Java code.
 
-| Java | KubeJS | descrption | cancelable |
-| :-----| :---- | :---- | :-----|
-| DropEvent | mbd.drop | add drops while breaking | disable drops of machine itself and its container's contents |
-| DynamicPatternEvent | mbd.dynamic_pattern | dynamically set the structure pattern of the machine according to the environment. (could create a new Pattern via `MbdFactoryBlockPattern`) | never formed |
-| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
-| OutputRedstoneEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
-| NeighborChangedEvent | mbd.output_redstone | redstone emmit | - |
-| PartAddedEvent | mbd.part_added | part block added as a part of a formed structure | - |
-| PartRemovedEvent | mbd.part_removed | fired while part block is removed from a structure | - |
-| ReadInitialDataEvent | mbd.read_initial_data | receive initial data from server | - |
-| WriteInitialDataEvent | mbd.write_initial_data | send initial data to remote | - |
-| ReceiveCustomDataEvent | mbd.receive_custom_data | receive data from server (send data call `component.writeCustomData()`) | - |
-| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
-| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
+| Java | KubeJS | Descrption | Cancelable | Side |
+| :-----| :---- | :---- | :-----| :-----|
+| DropEvent | mbd.drop | add drops while breaking | disable drops of machine itself and its container's contents | SERVER |
+| DynamicPatternEvent | mbd.dynamic_pattern | dynamically set the structure pattern of the machine according to the environment. (could create a new Pattern via `MbdFactoryBlockPattern`) | never formed | SERVER |
+| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - | SERVER |
+| OutputRedstoneEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - | SERVER |
+| NeighborChangedEvent | mbd.output_redstone | redstone emmit | - | SERVER |
+| PartAddedEvent | mbd.part_added | part block added as a part of a formed structure | - | SERVER |
+| PartRemovedEvent | mbd.part_removed | fired while part block is removed from a structure | - | SERVER |
+| ReadInitialDataEvent | mbd.read_initial_data | receive initial data from server | - | SERVER |
+| WriteInitialDataEvent | mbd.write_initial_data | send initial data to remote | - | SERVER |
+| ReceiveCustomDataEvent | mbd.receive_custom_data | receive data from server (send data call `component.writeCustomData()`) | - | SERVER |
+| RecipeFinishEvent | mbd.recipe_finish | fired while recipe finish | - | SERVER |
+| SetupRecipeEvent | mbd.setup_recipe | fired while a recipe found before execute | block execution | SERVER |
+| RightClickEvent | mbd.right_click | fired while player right click the machine | block gui opening and formed checking by click | SERVER |
+| StatusChangedEvent | mbd.status_changed| fired while status changed | block status changed | SERVER |
+| StructureFormedEvent | mbd.structure_formed | fired while structure formed | - | SERVER |
+| StructureInvalidEvent| mbd.structure_invalid| fired while structure invalid | - | SERVER |
+| UpdateFormedEvent | mbd.update_formed | fired each tick while structure formed | - | CLIENT |
+| UpdateRendererEvent | mbd.update_renderer | update current renderer, you can other renderer here | - | SERVER |
+| UpdateTickEvent | mbd.update_tick | fired each tick | - | SERVER |
