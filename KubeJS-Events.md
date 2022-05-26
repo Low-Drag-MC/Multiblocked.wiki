@@ -38,8 +38,7 @@ We just a brief description of what the event does. For parameters, see the Java
 | DropEvent | mbd.drop | add drops while breaking | disable drops of machine itself and its container's contents | SERVER |
 | DynamicPatternEvent | mbd.dynamic_pattern | dynamically set the structure pattern of the machine according to the environment. (could create a new Pattern via `MbdFactoryBlockPattern`) | never formed | SERVER |
 | NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - | SERVER |
-| OutputRedstoneEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - | SERVER |
-| NeighborChangedEvent | mbd.output_redstone | redstone emmit | - | SERVER |
+| OutputRedstoneEvent | mbd.output_redstone | redstone to emmit | - | SERVER |
 | PartAddedEvent | mbd.part_added | part block added as a part of a formed structure | - | SERVER |
 | PartRemovedEvent | mbd.part_removed | fired while part block is removed from a structure | - | SERVER |
 | ReadInitialDataEvent | mbd.read_initial_data | receive initial data from server | - | SERVER |
