@@ -36,3 +36,7 @@ We just a brief description of what the event does. For parameters, see the Java
 | Java | KubeJS | descrption | cancelable |
 | :-----| :---- | :---- | :-----|
 | DropEvent | mbd.drop | add drops while breaking | disable drops of machine itself and its container's contents |
+| DynamicPatternEvent | mbd.dynamic_pattern | dynamically set the structure pattern of the machine according to the environment. (could create a new Pattern via `MbdFactoryBlockPattern`) | never formed |
+| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
+| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
+| NeighborChangedEvent | mbd.neighbor_changed | fired while neighbor blocks changed | - |
