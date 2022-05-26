@@ -1,5 +1,5 @@
-In this page, we will show you how to create a custom renderer (model). Mbd comes with 7 built-in renderers: 
-[`Java Model`](#java-model), [`B3D Model`](#b3d-model-and-obj-model), [`OBJ Model`](#b3d-model-and-obj-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), [`Textured Particle`](#textured-particle), and [`GeckoLib Model`](#geckolib-model).
+In this page, we will show you how to create a custom renderer (model). Mbd comes with 5 built-in renderers: 
+[`Java Model`](#java-model), [`BlockState Model`](#blockstate-model), [`GregTech Model`](#gregtech-model), [`Textured Particle`](#textured-particle), and [`GeckoLib Model`](#geckolib-model).
 MBD also provides APIs that allows other mods to register new renderers, see TODO. In addition, MBD provides support **emissive texture**, **multi-layer model** for all renderers, see [Emissive Texture and Custom Layer](https://github.com/Low-Drag-MC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer) for details.
 
 ![image](https://user-images.githubusercontent.com/18493855/162584959-3c30dc65-c52b-4723-afb4-dadc728c0c5f.png)
@@ -15,7 +15,7 @@ Mbd also provided a feature as the `ResourceLoader` mod, allows users to add loc
 
 ### Java Model
 `Java Model`denote to the **JSON** model for the Java version of Minecraft. 
-If you don't know how to make a JSON model, check out Minecraft Wiki and Blockbench.
+If you don't know how to make a JSON model, check out Minecraft Wiki and Blockbench. (1.12.2's OBJ model has been implemented here too)
 
 _**It should be noted that North is the front of the model**_
 
@@ -31,15 +31,6 @@ Clicking the `F` button to open a file selector:
 **Note** if your model's texture is missing, probably because it was not loaded before, you can try to load textures by clicking the `refresh` button.
 
 ![image](https://user-images.githubusercontent.com/18493855/162585340-573e9123-aeea-424e-9cae-d5227be3169c.png)
-
-***
-
-### B3D Model and OBJ Model
-
-B3D models and OBJ models need to be saved in the `b3d` and `obj` folders. Make sure your model names end with '.b3d' and '.obj'. Besides, the '.mtl' file of OBJ should be in the same directory as the '.obj' file.
-
-![image](https://user-images.githubusercontent.com/18493855/162585777-4d2fcbf8-24c3-4f5b-a687-6cb07bae5de6.png)
-
 
 ***
 
@@ -85,11 +76,11 @@ Mbd allows you to drag with JEI to select a block (not in cheating mode), or sel
 
 `GeckoLib Model` is available when the `GeokoLib` mod is installed, can be used to render bedrock animation models, etc. See [GeokoLib Wiki](https://github.com/bernie-g/geckolib/wiki/Getting-Started) and Blockbench for how to create an animated model. 
 
-Please save your `xxx.geo.json` file in the `geo` folder(".minecrafft/config/multiblocked/assets/multiblocked/geo"), 
+Please save your `xxx.geo.json` file in the `geo` folder("./multiblocked/assets/multiblocked/geo"), 
 
-`xxx.animation.json` file in the `animations` folder(".minecrafft/config/multiblocked/assets/multiblocked/animations"), 
+`xxx.animation.json` file in the `animations` folder("./multiblocked/assets/multiblocked/animations"), 
 
-`xxx.png` file in the `textuers` folder(".minecrafft/config/multiblocked/assets/multiblocked/textuers"),
+`xxx.png` file in the `textuers` folder("./multiblocked/assets/multiblocked/textuers"),
 
 ![image](https://user-images.githubusercontent.com/18493855/162604062-6da2310d-30a0-403c-b007-eb8e8ac2c906.png)
 
