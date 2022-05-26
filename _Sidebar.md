@@ -14,6 +14,7 @@
 </details>
 <details>
   <summary>KubeJS</summary>
+
   - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
 
 </details>
