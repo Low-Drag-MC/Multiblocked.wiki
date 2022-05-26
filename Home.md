@@ -19,6 +19,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [Pattern](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Pattern)
 
 **KubeJS**
+  - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
 
 **Java Addon**
 
