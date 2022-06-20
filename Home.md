@@ -22,6 +22,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
 
 **Java Addon**
+ - [Maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
 
 **Demos**
   - [Examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
