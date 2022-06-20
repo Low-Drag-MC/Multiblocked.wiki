@@ -20,7 +20,7 @@
 </details>
 <details>
   <summary>Java Addon</summary>
-
+  - [Maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
 </details>
 <details>
   <summary>Demos</summary>
