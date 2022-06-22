@@ -16,7 +16,7 @@ protected List<Integer> handleRecipeInner(IO io, Recipe recipe, List<Integer> le
 }
 ```
 
-Besides, you may need to implement the ContentWidget for GUI shows up and configurator in the visual editor.
+Besides, you may need to implement the ContentWidget for GUI showing and configurator.
 ```java
 @Override
 public ContentWidget<? super Integer> createContentWidget() {
