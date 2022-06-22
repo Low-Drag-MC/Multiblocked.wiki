@@ -22,10 +22,11 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
 
 **Java Addon**
- - [Maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
+ - [maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
+ - [mod support](https://github.com/Low-Drag-MC/Multiblocked/wiki/Add-MBD-compatibility-support)
 
 **Demos**
-  - [Examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
+  - [examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
 
 **Links**
   - [中文入门教程，如果你苦于英语阅读](https://www.mcmod.cn/post/2300.html) --- by [星雨](https://center.mcmod.cn/218041)
