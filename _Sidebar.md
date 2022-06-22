@@ -21,12 +21,13 @@
 <details>
   <summary>Java Addon</summary>
 
-  - [Maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
+  - [maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
+  - [mod support](https://github.com/Low-Drag-MC/Multiblocked/wiki/Add-MBD-compatibility-support)
 
 </details>
 <details>
   <summary>Demos</summary>
 
-  - [Examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
+  - [examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
 
 </details>
