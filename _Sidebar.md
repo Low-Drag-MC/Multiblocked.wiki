@@ -16,7 +16,7 @@
 <details>
   <summary>KubeJS</summary>
 
-  - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
+  - [Current Supports](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
 
 </details>
 <details>
