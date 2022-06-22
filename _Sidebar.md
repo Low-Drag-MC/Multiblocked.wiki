@@ -9,6 +9,7 @@
     + [Emissive Texture and Custom Layer](https://github.com/Low-Drag-MC/Multiblocked/wiki/Emissive-Texture-and-Custom-Layer)
     + [Animation Models (Geckolib)](https://github.com/Low-Drag-MC/Multiblocked/wiki/Animation-Models-(Geckolib))
   - [RecipeMap](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-RecipeMap)
+    + [Creating Recipes with Datapack](https://github.com/Low-Drag-MC/Multiblocked/wiki/Creating-recipes-with-datapack)
   - [Pattern](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Pattern)
 
 </details>
