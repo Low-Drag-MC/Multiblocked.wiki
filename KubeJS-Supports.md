@@ -1,4 +1,7 @@
 ## Adding Recipes
+
+NOTE: This section only applies for Multiblocked in 1.18.2 (Version > 0.8).
+
 ```javascript
 onEvent('recipes', event => {
     event.recipes.multiblocked.multiblock("coal")
