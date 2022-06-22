@@ -21,15 +21,18 @@ onEvent('recipes', event => {
         .setChance(1)
         .setPerTick(false)
         //All gas/infuse/pigment use a same set of input structure
-        .inputGas({ type: "mekanism:hydrogen", amount: 1000 })
+        //.inputGas({ type: "mekanism:hydrogen", amount: 1000 })
         //Recipe conditions
         .thunder(1)
         .dimension("minecraft:nether")
         .biome("minecraft:plains")
         .yLevel(1, 10)
+        //Text
+        .text("sussy baka")
+        //Data
+        .data({ sus: true })
         .duration(100)
 })
-
 ```
 
 ## Event
@@ -43,7 +46,9 @@ let subID = ebfDefinition.getID() // "mbd.ebf"
 onEvent(`mbd.setup_recipe.${subID}`, event => {
     let recipe = event.getRecipe(); // get recipe found (matching IO requirement).
     let recipeLogic = event.getRecipeLogic(); // get RecipeLogic
-    let temp = recipe.getData("temperature") // get custom data
+    // get custom data
+    // use recipe.data.get("temperature") in 1.18.2 due to changes
+    let temp = recipe.getData("temperature") 
     if (temp != null) {
         if (temp > 1000) {
             // console.info(`ebf recipe cancel, ${temp} < 1000`)
