@@ -20,7 +20,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
   - [Localization](https://github.com/Low-Drag-MC/Multiblocked/wiki/Localization)
 
 **KubeJS**
-  - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
+  - [Current Supports](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Supports)
 
 **Java Addon**
  - [maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
