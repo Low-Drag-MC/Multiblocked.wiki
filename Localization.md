@@ -6,3 +6,7 @@ In `multiblocked/assets/multiblocked` folder:
 
 
 ![image](https://i.imgur.com/cJtpZex.png)
+
+Then write this:
+
+![image](https://i.imgur.com/gIXWAV9.png)
