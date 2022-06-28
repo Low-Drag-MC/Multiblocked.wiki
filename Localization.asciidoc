@@ -1,0 +1,4 @@
+In `multiblocked/assets/multiblocked` folder
+
+- Create a "lang" folder,
+- Then create an en_us file. Json (English),
