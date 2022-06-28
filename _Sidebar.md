@@ -11,6 +11,7 @@
   - [RecipeMap](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-RecipeMap)
     + [Creating Recipes with Datapack](https://github.com/Low-Drag-MC/Multiblocked/wiki/Creating-recipes-with-datapack)
   - [Pattern](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Pattern)
+  - [Localization](https://github.com/Low-Drag-MC/Multiblocked/wiki/Localization)
 
 </details>
 <details>
