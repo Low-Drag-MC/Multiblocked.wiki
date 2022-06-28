@@ -17,6 +17,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
     + [Animation Models (Geckolib)](https://github.com/Low-Drag-MC/Multiblocked/wiki/Animation-Models-(Geckolib))
   - [RecipeMap](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-RecipeMap)
   - [Pattern](https://github.com/Low-Drag-MC/Multiblocked/wiki/Tutorial:-Pattern)
+  - [Localization](https://github.com/Low-Drag-MC/Multiblocked/wiki/Localization)
 
 **KubeJS**
   - [events](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Events)
