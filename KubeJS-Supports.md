@@ -90,6 +90,6 @@ We just a brief description of what the event does. For parameters, see the Java
 | StatusChangedEvent | mbd.status_changed| fired while status changed | block status changed | SERVER |
 | StructureFormedEvent | mbd.structure_formed | fired while structure formed | - | SERVER |
 | StructureInvalidEvent| mbd.structure_invalid| fired while structure invalid | - | SERVER |
-| UpdateFormedEvent | mbd.update_formed | fired each tick while structure formed | - | CLIENT |
-| UpdateRendererEvent | mbd.update_renderer | update current renderer, you can other renderer here | - | SERVER |
+| UpdateFormedEvent | mbd.update_formed | fired each tick while structure formed | - | SERVER |
+| UpdateRendererEvent | mbd.update_renderer | update current renderer, you can other renderer here | - | CLIENT |
 | UpdateTickEvent | mbd.update_tick | fired each tick | - | SERVER |
