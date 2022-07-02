@@ -80,7 +80,7 @@ Please save your `xxx.geo.json` file in the `geo` folder("./multiblocked/assets/
 
 `xxx.animation.json` file in the `animations` folder("./multiblocked/assets/multiblocked/animations"), 
 
-`xxx.png` file in the `textuers` folder("./multiblocked/assets/multiblocked/textuers"),
+`xxx.png` file in the `textures` folder("./multiblocked/assets/multiblocked/textures"),
 
 ![image](https://user-images.githubusercontent.com/18493855/162604062-6da2310d-30a0-403c-b007-eb8e8ac2c906.png)
 
