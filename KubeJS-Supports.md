@@ -30,7 +30,7 @@ onEvent('recipes', event => {
         //Text
         .text("sussy baka")
         //Data
-        .data({ sus: true })
+        .data({ temperature: 1300 })
         .duration(100)
 })
 ```
@@ -47,8 +47,7 @@ onEvent(`mbd.setup_recipe.${subID}`, event => {
     let recipe = event.getRecipe(); // get recipe found (matching IO requirement).
     let recipeLogic = event.getRecipeLogic(); // get RecipeLogic
     // get custom data
-    // use recipe.data.get("temperature") in 1.18.2 due to changes
-    let temp = recipe.getData("temperature") 
+    let temp = recipe.getData().getInt("temperature")
     if (temp != null) {
         if (temp > 1000) {
             // console.info(`ebf recipe cancel, ${temp} < 1000`)
