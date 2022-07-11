@@ -17,7 +17,8 @@
 <details>
   <summary>KubeJS</summary>
 
-  - [Current Supports](https://github.com/Low-Drag-MC/Multiblocked/wiki/KubeJS-Supports)
+  - [Recipe](https://github.com/Low-Drag-MC/Multiblocked/wiki/Recipe)
+  - [Events](https://github.com/Low-Drag-MC/Multiblocked/wiki/Events)
 
 </details>
 <details>
