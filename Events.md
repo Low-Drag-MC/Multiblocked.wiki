@@ -58,3 +58,4 @@ We just a brief description of what the event does. For parameters, see the Java
 | UpdateTickEvent | mbd.update_tick | fired each tick | - | SERVER |
 | CreateUIEvent | mbd.create_ui| set the gui of the machine| disable gui | COMMON |
 | InitTraitUIEvent | mbd.trait_ui| set the custom gui page of the machien | - | COMMON |
+| RecipeUIEvent| mbd.recipe_ui| set the custom gui page of the recipe widget | - | COMMON |
