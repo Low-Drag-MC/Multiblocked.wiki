@@ -49,7 +49,7 @@ We just a brief description of what the event does. For parameters, see the Java
 | ReceiveCustomDataEvent | mbd.receive_custom_data | receive data from server (send data call `component.writeCustomData()`) | - | CLIENT |
 | RecipeFinishEvent | mbd.recipe_finish | fired while recipe finish | don't handle reipce output logic | SERVER |
 | SetupRecipeEvent | mbd.setup_recipe | fired while a recipe found before execute | block execution | SERVER |
-| RightClickEvent | mbd.right_click | fired while player right click the machine | block gui opening and formed checking by click | SERVER |
+| RightClickEvent | mbd.right_click | fired while player right click the machine | block gui opening and formed checking by click | COMMON |
 | StatusChangedEvent | mbd.status_changed| fired while status changed | block status changed | SERVER |
 | StructureFormedEvent | mbd.structure_formed | fired while structure formed | - | SERVER |
 | StructureInvalidEvent| mbd.structure_invalid| fired while structure invalid | - | SERVER |
