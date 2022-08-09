@@ -8,7 +8,7 @@ Similar to CTM, you only need to add a mcmeta file for the texture that you want
 
 ```json
 {
-    "multiblocked": {
+    "ldlib": {
         "emissive": true
     }
 }
@@ -24,7 +24,7 @@ Emissive is easy to understand. What's the use of rende layer? When the model co
 
 ```json
 {
-    "multiblocked": {
+    "ldlib": {
         "layer": "TRANSLUCENT"
     }
 }
