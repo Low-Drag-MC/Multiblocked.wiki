@@ -44,7 +44,7 @@ We just a brief description of what the event does. For parameters, see the Java
 | OutputRedstoneEvent | mbd.output_redstone | redstone to emmit | - | SERVER |
 | PartAddedEvent | mbd.part_added | part block added as a part of a formed structure | - | SERVER |
 | PartRemovedEvent | mbd.part_removed | fired while part block is removed from a structure | - | SERVER |
-| ReadInitialDataEvent | mbd.read_initial_data | receive initial data from server | - | SERVER |
+| ReadInitialDataEvent | mbd.read_initial_data | receive initial data from server | - | CLIENT |
 | WriteInitialDataEvent | mbd.write_initial_data | send initial data to remote | - | SERVER |
 | ReceiveCustomDataEvent | mbd.receive_custom_data | receive data from server (send data call `component.writeCustomData()`) | - | CLIENT |
 | RecipeFinishEvent | mbd.recipe_finish | fired while recipe finish | don't handle reipce output logic | SERVER |
