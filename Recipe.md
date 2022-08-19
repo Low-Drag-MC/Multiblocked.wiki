@@ -36,7 +36,7 @@ onEvent('recipes', event => {
 ```
 
 ***
-NOTE: This is only applies for Multiblocked in 1.16.5 and 1.18.2 (Version < 0.8).
+NOTE: This is only applies for outdated Multiblocked in 1.16.5 and 1.18.2 (Version < 0.8).
 
 ```javascript
 console.info('EBF Recipe Scripet')
