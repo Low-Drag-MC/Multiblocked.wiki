@@ -3,11 +3,7 @@ unpack in the minecraft root.
 
 ***
 
-[examples + scripts (baka_furnace)](https://github.com/Low-Drag-MC/Multiblocked/files/9899294/baka_furnace.zip)
-unpack in the minecraft root.
-
-[examples + scripts (infusion_matrix)](https://github.com/Low-Drag-MC/Multiblocked/files/9899909/infusion_matrix.zip)
-unpack in the minecraft root.
+[examples + scripts (infusion_matrix + baka_furnace)](https://github.com/Low-Drag-MC/Multiblocked/files/10050140/MDB-Example.zip)
 
 
 Thanks to [Baka943](https://github.com/baka943), who gives the code.
