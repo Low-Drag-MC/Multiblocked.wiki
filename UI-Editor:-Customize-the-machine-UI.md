@@ -7,7 +7,7 @@ Contents
 2. [Step 2: Create a MBD UI Project](#step-2-create-a-mbd-ui-project)
 3. [Step 3: Bind slots to containers(traits)](#step-3-bind-slots-to-containerstraits)
 
-## Step 1: Create a machine.
+## Step 1: Create a machine
 Let's make a furnace.
 
 ![image](https://user-images.githubusercontent.com/18493855/207226763-a5a3641a-e9d7-4f25-a537-04403ef04688.png)
@@ -44,7 +44,7 @@ Don't forget to select the recipemap.
 
 ![image](https://user-images.githubusercontent.com/18493855/207233604-42774faa-6314-4a4b-a012-b57c2a0560f3.png)
 
-## Step 2: Create a MBD UI Project.
+## Step 2: Create a MBD UI Project
 Open the UI Editor. (you have to open it via blueprint table for a properly workspace).
 
 ![image](https://user-images.githubusercontent.com/18493855/207235364-2a5f1314-f2c2-4824-9938-26453da75a8f.png)
@@ -122,5 +122,32 @@ Then, create a `Progress Texutre`
 Finally, use it as the progress texture.
 ![image](https://user-images.githubusercontent.com/18493855/207245294-610b9b38-bcd8-4f66-83d1-a7631e0c30d6.png)
 
-### Step 3: Bind slots to containers(traits).
+## Step 3: Bind slots to containers(traits)
+### Bind traits
+
+Binding machine `traits` to slots is not that hard, just by setting slots' `id` to the traits' corresponding `slotName`
+
+For example, we have added a item trait and a fluid trait with name `item_1` and `fluid_1`. So we can just set our item slot and fluid slot to have the same `id`.
+
+Here's an easier way to know which traits have slotnames. You can add traits definition files like this.
+
+![image](https://user-images.githubusercontent.com/18493855/207246846-f2d59a11-f08d-4f05-952a-d2687b44e98e.png)
+![image](https://user-images.githubusercontent.com/18493855/207248174-092095dc-75b9-41f2-a3ec-f8ffb4ccb49e.png)
+1. Left column refers to slotName found in traits.
+1. Right column refers to how many widgets are using it as their `id`.
+
+You can set them directly to the widget by dragging.
+
+![image](https://user-images.githubusercontent.com/18493855/207248820-c8279631-10ad-4fe7-940e-c82eca9c145d.png)
+
+Then, lets set `p1`, `f1` for two progress widgets and set `item_1` and `fluid_1` for slots.
+
+### Bind containers
+Thanks to the new magic, if you are using UI Ediotr, you can proxy and bind containers which is belong to the block in the structure.
+Which means, you can monitor containers of other blocks in the controller gui. So far, mbd just allow you proxy and display containers of `item`, `fluid` and `forge energy`.
+
+
+
+
+
 
