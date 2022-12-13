@@ -26,6 +26,12 @@
 
 </details>
 <details>
+  <summary>UI Editor</summary>
+
+  - [Customize Machine UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Customize-the-machine-UI)
+
+</details>
+<details>
   <summary>Java Addon</summary>
 
   - [maven](https://github.com/Low-Drag-MC/Multiblocked/wiki/Java-Addon)
