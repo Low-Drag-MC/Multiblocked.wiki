@@ -58,7 +58,7 @@ Open the UI Editor. (you have to open it via blueprint table for a properly work
 ![image](https://user-images.githubusercontent.com/18493855/207237186-ea8b2502-c5c5-45af-b5a2-e6f74d86002d.png)
 ![image](https://user-images.githubusercontent.com/18493855/207237339-18386e10-4389-4d8a-8b26-1c28aa8f09d5.png)
 
-### Add fuel slot
+### Add fuel slots
 Then we add fuel slots (coal slot and lava slot).
 
 ![image](https://user-images.githubusercontent.com/18493855/207238241-92a79524-04a1-4065-90b3-214935b7f02e.png)
@@ -90,8 +90,17 @@ Dragging them to labels' content.
 
 ![image](https://user-images.githubusercontent.com/18493855/207242472-fa95afc8-b425-4c17-b3ca-442230137dc7.png)
 
-### Add Recipe Progress and Fuel Progress
+### Add a Recipe Progress Bar and a Fuel Progress Bar
+Let's add two `Progress Widget` for them.
 
+![image](https://user-images.githubusercontent.com/18493855/207243195-1a51f3ee-7a02-49cb-bb88-a140b9834429.png)
+
+-- We tried to make a modern progress bar :)
+F
+
+![image](https://user-images.githubusercontent.com/18493855/207243732-a6360048-c749-4dd8-8d41-b496594ed915.png)
+
+![image](https://user-images.githubusercontent.com/18493855/207243689-52f04ebe-2dfc-42a6-bc35-defba10376e0.png)
 
 
 
