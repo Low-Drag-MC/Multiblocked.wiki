@@ -29,6 +29,7 @@
   <summary>UI Editor</summary>
 
   - [Customize Machine UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Customize-the-machine-UI)
+  - [Customize JEI/REI UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Custom-JEI---REI-UI)
 
 </details>
 <details>
