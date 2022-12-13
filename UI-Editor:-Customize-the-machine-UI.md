@@ -7,7 +7,7 @@ Contents
 2. [Step 2: Create a MBD UI Project](#step-2-create-a-mbd-ui-project)
 3. [Step 3: Bind slots to containers(traits)](#step-3-bind-slots-to-containerstraits)
 3. [Step 4: Use custom UI for machine](#step-4-use-custom-ui-for-machine)
-4. [Demo](#demo)
+4. [Demo and Download](#demo-and-download)
 
 ## Step 1: Create a machine
 Let's make a furnace.
@@ -87,7 +87,7 @@ We decorate the fluid tank a little bit.
 3. Add a green color frame texture as a overlay.
 
 ### Add input / output slots
-Then we add fuel slots (coal slot and lava slot). because a dispenser has 9 slots, we add 18 slots for the input and the output.
+Then we add input / output slots which are from dispensers. Because a dispenser has 9 slots, we add 18 slots for the input and the output.
 
 ![image](https://user-images.githubusercontent.com/18493855/207240133-a258c75b-ec5b-4a6e-ae14-4e18daafd9c9.png)
 **TIPS: You can use copy/paste/align, group to help you setup layout quickly**
@@ -177,8 +177,11 @@ Last step, set your machine to use the project you saved.
 
 save everythings, open your controller.
 
-## Demo
-Look at our machine. Isn't it great?
+## Demo and Download
+Look at our machine. Isn't it awesome? You can also download all my files as an example.
 
 ![mbd_machine_demo](https://user-images.githubusercontent.com/18493855/207268006-96740005-8a21-4f7c-82e6-9a6dcb3b1e52.gif)
+
+[ui_editor.zip](https://github.com/Low-Drag-MC/Multiblocked/files/10216484/ui_editor.zip)
+
 
