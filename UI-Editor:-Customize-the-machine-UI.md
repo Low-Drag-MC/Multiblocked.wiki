@@ -6,6 +6,8 @@ Contents
 1. [Step 1: Create a machine](#step-1-create-a-machine)
 2. [Step 2: Create a MBD UI Project](#step-2-create-a-mbd-ui-project)
 3. [Step 3: Bind slots to containers(traits)](#step-3-bind-slots-to-containerstraits)
+3. [Step 4: Use custom UI for machine](#step-4-use-custom-ui-for-machine)
+4. [Demo](#demo)
 
 ## Step 1: Create a machine
 Let's make a furnace.
@@ -33,6 +35,13 @@ Let's make a furnace.
 ![image](https://user-images.githubusercontent.com/18493855/207234294-8f0e6b9f-0a29-49c1-aed4-442dc0e8c454.png)
 ![image](https://user-images.githubusercontent.com/18493855/207234488-627f70b1-e0a0-4336-8064-13ae9cc52cf7.png)
 ![image](https://user-images.githubusercontent.com/18493855/207234798-2d8192cf-b0f8-4eae-b174-4fbac2244aea.png)
+
+Then, adjust its pattern. Make the left one to input only and set its slotname with `input`. Similarly, set the right one to output only and set its slotname with `output`.
+
+![image](https://user-images.githubusercontent.com/18493855/207250878-b341c79d-d7b4-41fc-a5e8-746ef41ee688.png)
+![image](https://user-images.githubusercontent.com/18493855/207251307-cf9bbf1c-20e2-4bd9-88fa-0ae6b367910f.png)
+
+
 
 Create a new Recipe Map. rename it `ui_editor_furnace`. Add fuels and a recipe.
 
@@ -146,8 +155,30 @@ Then, lets set `p1`, `f1` for two progress widgets and set `item_1` and `fluid_1
 Thanks to the new magic, if you are using UI Ediotr, you can proxy and bind containers which is belong to the block in the structure.
 Which means, you can monitor containers of other blocks in the controller gui. So far, mbd just allow you proxy and display containers of `item`, `fluid` and `forge energy`.
 
+Remember we set the slotName (`input` and `output`) for dispenser [earlier](#machine-settings-are-as-follows), and now we're using it.
+1. For `item` and `fluid`, the binding id is `{slotName}_{index}`, index refer to the index of its inner container.
+2. For `forge energy`, the binding id is `{slotName}`.
+so, we just name all input slots with id (e.g. `input_0`, `input_1`, ...), and all output slots with id (e.g. `output_0`, `output_1`, ...).
+Unfortunately, you have to set them manually so far.
 
+![image](https://user-images.githubusercontent.com/18493855/207254187-f80024ee-dd13-4ec5-8327-ff405273fbd6.png)
 
+## Step 4: Use custom UI for machine
+Thank goodness you've done most of the setup. Finally, don't forget to save your project.
 
+![image](https://user-images.githubusercontent.com/18493855/207254794-f407e6ac-e797-4380-bc66-551893c0ab4f.png)
 
+I just saved it under the ui folder and nameed it as `ui_eidtor_furnace`
+
+Last step, set your machine to use the project you saved.
+
+![image](https://user-images.githubusercontent.com/18493855/207255032-06a74b72-4ee4-4d43-9f67-56ca2493bc53.png)
+![image](https://user-images.githubusercontent.com/18493855/207255124-0fb7a8e8-519c-4cbf-9073-8764679fbcb2.png)
+
+save everythings, open your controller.
+
+## Demo
+Look at our machine. Isn't it great?
+
+![mbd_machine_demo](https://user-images.githubusercontent.com/18493855/207268006-96740005-8a21-4f7c-82e6-9a6dcb3b1e52.gif)
 
