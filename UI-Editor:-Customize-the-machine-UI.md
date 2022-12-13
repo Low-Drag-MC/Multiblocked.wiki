@@ -2,7 +2,7 @@
 
 Next follow the tutorial to create a new machine and make its UI!!
 
-## Step 1 create a machine.
+## Step 1 Create a machine.
 Let's make a furnace.
 
 ![image](https://user-images.githubusercontent.com/18493855/207226763-a5a3641a-e9d7-4f25-a537-04403ef04688.png)
@@ -38,6 +38,60 @@ Create a new Recipe Map. rename it `ui_editor_furnace`. Add fuels and a recipe.
 Don't forget to select the recipemap.
 
 ![image](https://user-images.githubusercontent.com/18493855/207233604-42774faa-6314-4a4b-a012-b57c2a0560f3.png)
+
+## Step 2 Create a MBD UI Project.
+Open the UI Editor. (you have to open it via blueprint table for a properly workspace).
+
+![image](https://user-images.githubusercontent.com/18493855/207235364-2a5f1314-f2c2-4824-9938-26453da75a8f.png)
+
+### Create a new project.
+
+![image](https://user-images.githubusercontent.com/18493855/207235604-6ba076d5-aa0b-4532-b292-1904a74d475f.png)
+
+### Add the player inventory.
+1. You can use the built-in Player Inventory which is provided by `Custom Tab`. It's slots have already been bound to the player inverntory.
+
+![image](https://user-images.githubusercontent.com/18493855/207236072-d58de4f1-0993-47b2-bae9-1518355c005b.png)
+
+2. Besides, you add a new slot, and set it `id` like `player_inv_{index}`, `index` here refers to the index of the player inventory. So, lets try to add another slot to display the contents of the first slot in inventory.
+
+![image](https://user-images.githubusercontent.com/18493855/207237186-ea8b2502-c5c5-45af-b5a2-e6f74d86002d.png)
+![image](https://user-images.githubusercontent.com/18493855/207237339-18386e10-4389-4d8a-8b26-1c28aa8f09d5.png)
+
+### Add fuel slot
+Then we add fuel slots (coal slot and lava slot).
+
+![image](https://user-images.githubusercontent.com/18493855/207238241-92a79524-04a1-4065-90b3-214935b7f02e.png)
+1. Item Slot
+2. Fluid Slot
+
+We decorate the fluid tank a little bit.
+
+![image](https://user-images.githubusercontent.com/18493855/207239045-857a417a-6952-407a-8bbe-915f52b9e402.png)
+1. Set a gray color texture as its background
+2. Disable amount rendering
+3. Add a green color frame texture as a overlay.
+
+### Add input / output slots
+Then we add fuel slots (coal slot and lava slot). because a dispenser has 9 slots, we add 18 slots for the input and the output.
+
+![image](https://user-images.githubusercontent.com/18493855/207240133-a258c75b-ec5b-4a6e-ae14-4e18daafd9c9.png)
+**TIPS: You can use copy/paste/align, group to help you setup layout quickly**
+
+After adding slots, we also can add `label` to introduce them.
+
+![image](https://user-images.githubusercontent.com/18493855/207241927-21ce1eb3-e484-4988-817a-b0198338abd9.png)
+
+Then we add localizied lang entries.
+
+![image](https://user-images.githubusercontent.com/18493855/207242115-5539c370-af9b-478c-ac64-b470fc8bd74b.png)
+
+Dragging them to labels' content.
+
+![image](https://user-images.githubusercontent.com/18493855/207242472-fa95afc8-b425-4c17-b3ca-442230137dc7.png)
+
+### Add Recipe Progress and Fuel Progress
+
 
 
 
