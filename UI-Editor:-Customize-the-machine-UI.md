@@ -1,4 +1,4 @@
-**Before you read this article, make sure you know how to use the UI Editor provided by LDLib [WIKI](https://github.com/Low-Drag-MC/LDLib/wiki).**
+**Before you read this tuto, make sure you know how to use the UI Editor provided by LDLib [WIKI](https://github.com/Low-Drag-MC/LDLib/wiki).**
 
 Next follow the tutorial to create a new machine and make its UI!!
 
