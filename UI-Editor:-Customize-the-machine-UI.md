@@ -2,7 +2,12 @@
 
 Next follow the tutorial to create a new machine and make its UI!!
 
-## Step 1 Create a machine.
+Contents
+1. [Step 1: Create a machine](#step-1-create-a-machine)
+2. [Step 2: Create a MBD UI Project](#step-2-create-a-mbd-ui-project)
+3. [Step 3: Bind slots to containers(traits)](#step-3-bind-slots-to-containerstraits)
+
+## Step 1: Create a machine.
 Let's make a furnace.
 
 ![image](https://user-images.githubusercontent.com/18493855/207226763-a5a3641a-e9d7-4f25-a537-04403ef04688.png)
@@ -39,12 +44,12 @@ Don't forget to select the recipemap.
 
 ![image](https://user-images.githubusercontent.com/18493855/207233604-42774faa-6314-4a4b-a012-b57c2a0560f3.png)
 
-## Step 2 Create a MBD UI Project.
+## Step 2: Create a MBD UI Project.
 Open the UI Editor. (you have to open it via blueprint table for a properly workspace).
 
 ![image](https://user-images.githubusercontent.com/18493855/207235364-2a5f1314-f2c2-4824-9938-26453da75a8f.png)
 
-### Create a new project.
+### Create a new project and build your ui.
 
 ![image](https://user-images.githubusercontent.com/18493855/207235604-6ba076d5-aa0b-4532-b292-1904a74d475f.png)
 
@@ -117,5 +122,5 @@ Then, create a `Progress Texutre`
 Finally, use it as the progress texture.
 ![image](https://user-images.githubusercontent.com/18493855/207245294-610b9b38-bcd8-4f66-83d1-a7631e0c30d6.png)
 
-
+### Step 3: Bind slots to containers(traits).
 
