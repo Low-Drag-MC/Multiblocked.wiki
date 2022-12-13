@@ -96,11 +96,26 @@ Let's add two `Progress Widget` for them.
 ![image](https://user-images.githubusercontent.com/18493855/207243195-1a51f3ee-7a02-49cb-bb88-a140b9834429.png)
 
 -- We tried to make a modern progress bar :)
-F
+Firstly, lets create a new `color rect texture`.
 
 ![image](https://user-images.githubusercontent.com/18493855/207243732-a6360048-c749-4dd8-8d41-b496594ed915.png)
+![image](https://user-images.githubusercontent.com/18493855/207244082-76bfae4f-1399-4263-a281-d73387f9af6d.png)
+1. Make it gray color.
+2. Make its corners with 10 radius.
+
+Secondly, copy and paste a new one, and make it red color.
+ 
+![image](https://user-images.githubusercontent.com/18493855/207244525-4d501614-6194-4976-86f2-c5f5c8e69f52.png)
+
+Then, create a `Progress Texutre`
 
 ![image](https://user-images.githubusercontent.com/18493855/207243689-52f04ebe-2dfc-42a6-bc35-defba10376e0.png)
+![image](https://user-images.githubusercontent.com/18493855/207244729-6b995b9a-d6d3-4aa2-b18a-226f2d906585.png)
+1. Set its direction (`LEFT_TO_RIGHT`).
+2. Set progress textures to what we created abvoe.
+
+Finally, use it as the progress texture.
+![image](https://user-images.githubusercontent.com/18493855/207245294-610b9b38-bcd8-4f66-83d1-a7631e0c30d6.png)
 
 
 
