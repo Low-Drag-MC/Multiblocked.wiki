@@ -6,9 +6,8 @@ Contents
 1. [Step 1: Setup Recipe UI Name](#step-1-setup-recipe-ui-name)
 2. [Step 2: Make a recipe UI](#step-2-make-a-recipe-ui)
 3. [Step 3: Bind slots to ingredients](#step-3-bind-slots-to-ingredients)
-3. [Step 4: Use custom UI for machine](#step-4-use-custom-ui-for-machine)
-4. [Demo and Download](#demo-and-download)**Before you read this tuto, make sure you have finished last [tuto](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor%3A-Customize-the-machine-UI/_edit).**
-
+3. [Step 4: Use custom UI for RecipeMap](#step-4-use-custom-ui-for-recipemap)
+4. [Demo and Download](#demo-and-download)
 
 ## Step 1:  Setup Recipe UI Name
 Reopen the `RecipeMap` which we have created. Then set ingredients' `ui name`.
@@ -45,3 +44,20 @@ Then, drag them to slots.
 Finally, don't forget to save your project as a **new project**. Let's save it as `ui_editor_furnace_jei.mbdui`
 
 ![image](https://user-images.githubusercontent.com/18493855/207387208-8969c275-5346-4d73-adfe-b30c1d84dad3.png)
+
+## Step 4: Use custom UI for RecipeMap
+
+Last step, set your recipemap to use the project you saved.
+
+![image](https://user-images.githubusercontent.com/18493855/207387519-bba2f835-e7cd-45b7-8c9d-57b02101f89d.png)
+
+save everythings, **reload your game**.
+
+## Demo and Download
+Lets check JEI's categories. Really Cool! You can also download all my files as an example.
+
+![image](https://user-images.githubusercontent.com/18493855/207389594-347d2eb3-ef63-4ebb-957f-86b851d40549.png)
+
+[ui_editor_jei.zip](https://github.com/Low-Drag-MC/Multiblocked/files/10220038/ui_editor_jei.zip)
+
+
