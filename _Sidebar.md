@@ -30,6 +30,7 @@
 
   - [Customize Machine UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Customize-the-machine-UI)
   - [Customize JEI/REI UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Custom-JEI---REI-UI)
+  - [Register Widget Events via KJS](https://github.com/Low-Drag-MC/Multiblocked/wiki/Register-Widget-Events-via-KJS)
 
 </details>
 <details>
