@@ -4,7 +4,7 @@ You may be confused about what the button and other widgets in the ui editor are
 Don't worry, this tutorial will guide you through using them.
 
 We will make a trash can that can record the marked items.
-Click the button to empty the inventory of the same items as the mark.
+Click the button to empty the inventory of the same items as filters.
 
 Contents
 1. [Step 1: Create a trash can](#step-1-create-a-trash-can)
