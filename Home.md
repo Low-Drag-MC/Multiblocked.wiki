@@ -31,6 +31,7 @@ The goal was to make it as easy as possible for modpack/mod authors to create mu
 **UI Editor**
   - [Customize Machine UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Customize-the-machine-UI)
   - [Customize JEI/REI UI](https://github.com/Low-Drag-MC/Multiblocked/wiki/UI-Editor:-Custom-JEI---REI-UI)
+  - [Register Widget Events via KJS](https://github.com/Low-Drag-MC/Multiblocked/wiki/Register-Widget-Events-via-KJS)
 
 **Demos**
   - [examples](https://github.com/Low-Drag-MC/Multiblocked/wiki/Examples)
