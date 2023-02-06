@@ -81,6 +81,8 @@ NOTE:Use MbdRegistry.getCapability(name) to get Capability
 
 ### Examples:
 
+This example shows that if there is a netherite_block in the structure, then it change the output probability of all recipes by *2, decreases the recipe duration when there is a diamond_block, and adds gold ingots to the output when there is a gold_block.
+
 ```js
 onEvent('mbd.setup_recipe.tester.updatable', event => {
     //Don't forget this line unless you want to modify the dynamic recipe!
