@@ -47,7 +47,8 @@ We just a brief description of what the event does. For parameters, see the Java
 | ReadInitialDataEvent | mbd.read_initial_data | receive initial data from server | - | CLIENT |
 | WriteInitialDataEvent | mbd.write_initial_data | send initial data to remote | - | SERVER |
 | ReceiveCustomDataEvent | mbd.receive_custom_data | receive data from server (send data call `component.writeCustomData()`) | - | CLIENT |
-| RecipeFinishEvent | mbd.recipe_finish | fired while recipe finish | don't handle reipce output logic | SERVER |
+| RecipeFinishEvent.Pre | mbd.recipe_finish_pre| fired while recipe finish(Before handle output) | don't handle reipce output logic | SERVER |
+| RecipeFinishEvent.Post | mbd.recipe_finish_post| fired while recipe finish | do not check if the conditions and inputs for the next time are met when the recipe is completed.(Change the structure of the multi-block here) | SERVER |
 | SetupRecipeEvent | mbd.setup_recipe | fired while a recipe found before execute | block execution | SERVER |
 | RightClickEvent | mbd.right_click | fired while player right click the machine | block gui opening and formed checking by click | COMMON |
 | StatusChangedEvent | mbd.status_changed| fired while status changed | block status changed | SERVER |
