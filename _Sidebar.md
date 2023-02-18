@@ -23,6 +23,7 @@
   - [Recipe](https://github.com/Low-Drag-MC/Multiblocked/wiki/Recipe)
   - [Recipe2](https://github.com/Themporal/Multiblocked/wiki/KubeJS-Recipes)
   - [Recipe Condition](https://github.com/Low-Drag-MC/Multiblocked/wiki/Recipe-Condition)
+  - [Recipe Converter](https://github.com/Low-Drag-MC/Multiblocked/wiki/Recipe-Converter)
   - [Events](https://github.com/Low-Drag-MC/Multiblocked/wiki/Events)
   - [Dynamic Recipe](https://github.com/Low-Drag-MC/Multiblocked/wiki/Dynamic-Recipe)
 
