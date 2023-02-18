@@ -2,7 +2,8 @@
 This tool helps you to convert recipes from other sources into mbd recipes, for example you can import recipes from a furnace into a recipe
 map.
 
-##Examples
+## Examples
+
 ```js
 var Ingredient = java('net.minecraft.world.item.crafting.Ingredient')
 
