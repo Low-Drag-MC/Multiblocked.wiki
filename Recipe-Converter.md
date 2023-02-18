@@ -8,6 +8,9 @@ map.
 var Ingredient = java('net.minecraft.world.item.crafting.Ingredient')
 
 //convert crafting recipe and smelting recipe to mbd recipe.
+//event.register(String recipeType, String recipeMap, (recipe, map) =>{
+// use map to add recipe.
+//})
 onEvent('mbd.recipe_converter_register', event => {
     console.info("Starting conversion of recipes")
     event.register('minecraft:smelting', 'converter_map', (recipe, map) => {
