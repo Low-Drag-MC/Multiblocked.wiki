@@ -4,7 +4,7 @@
 
 The goal was to make it as easy as possible for modpack/mod authors to create multiblocks to bring together different concepts from different mods (power, mana, vis etc), and provide extremely detailed manipulation for these concepts. MBD is essentially both a tweaker mod and a library that provides rendering and logic-checking APIs.
 
-### Note: [1.12.2 wiki](https://github.com/Low-Drag-MC/Multiblocked/wiki)
+### Note: [1.12.2 wiki](https://github.com/CleanroomMC/Multiblocked/wiki)
 ### I strongly reconmend you to check it: [wiki with some latest features](https://github.com/Themporal/Multiblocked/wiki/Multiblock-Structure-Pattern)
 
 ## Contents
